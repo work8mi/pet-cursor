@@ -1,0 +1,12 @@
+# Build & local toolchain artifacts
+/target/
+/.toolchain/
+/.verify_install*/
+/previews/
+/previews_v2/
+/dist/*.exe
+/dist/*.dmg
+/assets/*.ico
+/assets/*.icns
+/assets/*.iconset/
+*.DS_Store

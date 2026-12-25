@@ -251,7 +251,7 @@ void mac_init_app(int32_t logical_size) {
         [win orderFrontRegardless];
         gDelegate.overlayWindow = win;
 
-        gDelegate.statusItem = [[NSStatusBar systemStatusBar] statusItemWithLength:NSVariableLength];
+        gDelegate.statusItem = [[NSStatusBar systemStatusBar] statusItemWithLength:NSVariableStatusItemLength];
         [gDelegate installGlobalMonitors];
         [gDelegate installGlobalHotKey];
 

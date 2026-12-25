@@ -13,6 +13,8 @@ ICNS_PATH="$ROOT_DIR/target/PetCursor.icns"
 
 cd "$ROOT_DIR"
 
+export MACOSX_DEPLOYMENT_TARGET="12.0"
+
 echo "=== 1/6 Running Rust unit tests on macOS ==="
 cargo test
 

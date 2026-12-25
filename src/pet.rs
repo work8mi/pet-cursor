@@ -76,6 +76,7 @@ impl Rgb {
     }
 }
 
+#[allow(dead_code)]
 #[derive(Debug, Clone, Copy)]
 pub struct CoatPalette {
     pub primary: Rgb,
@@ -210,6 +211,7 @@ impl PetCoat {
     }
 }
 
+#[allow(dead_code)]
 #[derive(Debug, Clone, Copy)]
 pub struct RigProportions {
     pub body_len: f32,

@@ -1,3 +1,5 @@
+> 🙏 特别感谢 [@bitan_builds](https://x.com/bitan_builds)：在推特上看到他的网页版 [Cat Cursor](https://cat-cursor-xi.vercel.app/) 后非常喜欢，于是把它做成了完全离线的 Windows 桌面版（现已同步支持 macOS）。
+
 # Pet Cursor for Windows
 
 一款用 **Rust** 编写的轻量级 Windows 桌面宠物光标伴随软件，参考 [cat-cursor-xi.vercel.app](https://cat-cursor-xi.vercel.app/) 的贴纸风程序化 3D 骨骼动画设计，首版即支持 **猫 / 狗一键切换**、**苹果风格系统指针改造** 与 **灵动打字互动**。

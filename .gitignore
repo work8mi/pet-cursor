@@ -2,8 +2,7 @@
 /target/
 /.toolchain/
 /.verify_install*/
-/previews/
-/previews_v2/
+/previews*/
 /dist/*.exe
 /dist/*.dmg
 /assets/*.ico

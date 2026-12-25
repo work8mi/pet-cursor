@@ -15,6 +15,7 @@ mod render;
 mod sound;
 #[cfg(target_os = "windows")]
 mod win_app;
+mod zrender;
 
 use std::path::PathBuf;
 

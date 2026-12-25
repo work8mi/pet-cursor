@@ -96,6 +96,7 @@ pub struct Projected {
     pub x: f32,
     pub y: f32,
     /// Smaller depth = closer to camera
+    #[allow(dead_code)]
     pub depth: f32,
 }
 
@@ -141,6 +142,7 @@ impl Camera {
     }
 
     /// Camera forward direction in world space (points away from viewer)
+    #[allow(dead_code)]
     #[inline]
     pub fn forward_world(&self) -> Vec3 {
         let (sp, cp) = self.pitch.sin_cos();
@@ -148,6 +150,7 @@ impl Camera {
     }
 
     /// Visibility cosine (>0 means normal faces the camera)
+    #[allow(dead_code)]
     #[inline]
     pub fn facing_camera(&self, local_normal: Vec3) -> f32 {
         let wn = self.rotate_world(local_normal).norm();
